@@ -1,0 +1,6 @@
+var interviewDate: String? = "15 December 2026"
+if let date = interviewDate {
+    print("Interview Date: \(date)")
+} else {
+    print("Interview Date Not Scheduled")
+}
